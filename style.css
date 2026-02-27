@@ -1,0 +1,28 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 20px;
+}
+
+#contentArea {
+    margin: 20px 0;
+}
+
+input {
+    border: 1px solid #4bdd83;
+    padding: 8px;
+    width: 300px;
+    margin-bottom: 10px;
+}
+
+button {
+    padding: 8px 12px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+.highlight {
+    background-color: rgb(4, 11, 27);
+    border: 1px solid rgb(247, 18, 48);
+    font-weight: bold;
+    color: white;
+}
